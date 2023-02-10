@@ -1,1 +1,3 @@
-s
+`store = {
+session: sessionReducer
+}`
