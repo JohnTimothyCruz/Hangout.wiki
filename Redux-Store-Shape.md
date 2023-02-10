@@ -1,4 +1,5 @@
 ```js
 store = {
 session: {}
-}```
+}
+```
